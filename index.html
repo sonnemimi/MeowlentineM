@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Will you be my meowlentine?</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+<header>
+
+        <h1>Happy Valentines Day!</h1>
+
+    </header>
+
+    <div class="heart"></div>
+
+    <img src="./kitties.jfif" alt="наше фото" class="romantic-photo">
+
+    <section class="message">
+        <p>Ты делаешь каждый мой день особенным!🩷</p>
+    </section>
+
+    
+    <div class="valentine-choice">
+        <h2 id="question">Will you be my meowlentine?</h2>
+        <div class="btn-container" id="buttons">
+            <button class="btn yes" onclick="answerYes()">Да!</button>
+            <button class="btn no" id="noButton" onmouseover="moveButton()">Нет</button>
+        </div>
+        <p id="response-message"></p>
+    </div>
+
+    
+    <script>
+        function answerYes() {
+            document.getElementById('question').innerHTML = "Урааа! Я знала! 🩷";
+            document.getElementById('response-message').innerHTML = "Я люплю тепя, мой котик!";
+            document.getElementById('buttons').style.display = 'none';
+        }
+
+        function moveButton() {
+            const btn = document.getElementById('noButton');
+            const x = Math.random() * (window.innerWidth - btn.offsetWidth);
+            const y = Math.random() * (window.innerHeight - btn.offsetHeight);
+            btn.style.position = 'absolute';
+            btn.style.left = x + 'px';
+            btn.style.top = y + 'px';
+        }
+    </script>
+
+</body>
+</html>

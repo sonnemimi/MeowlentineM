@@ -1,0 +1,78 @@
+body {
+    background-color: #fff0f5; 
+    font-family: 'Segoe UI', sans-serif; 
+    color: #d02090;
+    text-align: center;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+}
+
+h1 {
+    font-size: 2.5rem;
+    margin-top: 20px;
+}
+
+.heart {
+    background-color: #F875AA ;
+    display: inline-block;
+    height: 50px;
+    position: relative;
+    transform: rotate(-45deg);
+    width: 50px;
+    margin: 50px 0;
+    animation: heartbeat 1.2s infinite; 
+}
+
+.heart:before, .heart:after {
+    content: "";
+    background-color: #F875AA;
+    border-radius: 50%;
+    height: 50px;
+    position: absolute;
+    width: 50px;
+}
+
+.heart:before { top: -25px; left: 0; }
+.heart:after { left: 25px; top: 0; }
+
+@keyframes heartbeat {
+    0% { transform: rotate(-45deg) scale(1); }
+    20% { transform: rotate(-45deg) scale(1.1); }
+    40% { transform: rotate(-45deg) scale(1); }
+    60% { transform: rotate(-45deg) scale(1.2); }
+    100% { transform: rotate(-45deg) scale(1); }
+}
+
+
+.romantic-photo {
+    width: 280px;
+    border: 10px solid white;
+    border-radius: 15px; 
+    box-shadow: 0 8px 15px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+}
+
+.btn {
+    padding: 15px 35px;
+    font-size: 1.2rem;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    margin: 10px;
+    transition: 0.3s; 
+}
+
+.yes { background-color: #ff4d6d; color: white; }
+.no { background-color: #dee2e6; color: #6c757d; }
+
+.btn:hover { transform: scale(1.1); }
+
+#response-message {
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-top: 20px;
+}
